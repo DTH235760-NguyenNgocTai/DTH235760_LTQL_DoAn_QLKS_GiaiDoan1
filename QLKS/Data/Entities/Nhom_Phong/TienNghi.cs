@@ -4,7 +4,7 @@ using System.Text;
 
 namespace QLKS.Data.Entities.Nhom_Phong
 {
-    internal class TienNghi
+    public class TienNghi
     {
         public int TienNghiId { get; set; }
         public string TenTienNghi { get; set; } = string.Empty;

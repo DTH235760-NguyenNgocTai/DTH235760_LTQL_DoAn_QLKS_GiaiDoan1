@@ -6,7 +6,7 @@ using System.Text;
 
 namespace QLKS.Data.Entities.Nhom_Phong
 {
-    internal class LoaiPhong
+    public class LoaiPhong
     {
         public int LoaiPhongId { get; set; }
         public string TenLoaiPhong { get; set; } = string.Empty;

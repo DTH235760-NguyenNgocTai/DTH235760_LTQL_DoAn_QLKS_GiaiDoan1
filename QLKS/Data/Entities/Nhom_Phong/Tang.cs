@@ -5,7 +5,7 @@ using System.Text;
 
 namespace QLKS.Data.Entities.Nhom_Phong
 {
-    internal class Tang
+    public class Tang
     {
         public int TangId { get; set; }
         public int SoTang { get; set; }
